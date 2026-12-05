@@ -23,6 +23,7 @@ I designed a Warren truss for a 12 m pedestrian bridge (2.6 m tall, 4 panels of 
 
 ![Iteration 1]({{ "/assets/images/iter1-excel.png" | relative_url }})
 ![Iteration 2]({{ "/assets/images/iter2-excel.png" | relative_url }})
+
 [Download my Excel calculations (both iterations)]({{ "/assets/images/truss-design.xlsx" | relative_url }})
 
 I chose Iteration 2 because Iteration 1 had FS = 2.01, with no margin for real world uncertainty. Iteration 2 adds 18 kg (8%) for FS ≥ 2.29.
